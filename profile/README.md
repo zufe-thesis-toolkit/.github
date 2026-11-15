@@ -5,7 +5,8 @@
 | 工具与项目 | 描述 |
 | --- | --- |
 | ZUFE-Thesis-Typst | 核心 Typst 论文模板 |
-| ZUFE-Thesis-Quarto | Quarto 扩展（目前基于 LaTeX，准备迁移至 Typst 依赖） |
+| ZUFE-Thesis-Quarto（Lyre） | Quarto 扩展（基于 LaTeX）|
+| ZUFE-Thesis-Quarto（Trumpet） | Quarto 扩展（基于 Typst）|
 | ZUFE-Thesis-Office | Word / WPS 插件（暂时取消） |
 | ZUFE-Thesis-Desktop | Desktop App，提供一条龙式的、优雅的论文写作体验 |
 | ZUFE-Thesis-Skill | 规划中...（要不要有我自己都不清楚） |
