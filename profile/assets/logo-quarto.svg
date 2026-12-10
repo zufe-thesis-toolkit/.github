@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="Quarto logo">
+  <title>Quarto</title>
+  <defs>
+    <linearGradient id="quarto-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B9BD5"/>
+      <stop offset="100%" stop-color="#3B73AA"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="23" height="23" rx="5.5" fill="url(#quarto-bg)" stroke="#386FA4" stroke-opacity="0.45"/>
+  <g transform="translate(4.5, 4.5) scale(0.625)" fill="#FFFFFF">
+    <path opacity="0.85" d="M11.146 11.35V0C5.106.427.326 5.308 0 11.35h11.146Z"/>
+    <path d="M12.65 11.35H24C23.675 5.247 18.753.325 12.65 0v11.35Z"/>
+    <path d="M11.146 12.854H.02c.427 5.94 5.166 10.699 11.105 11.105V12.854h.021Z"/>
+    <path opacity="0.85" d="M12.65 12.854V24c6.042-.325 10.923-5.105 11.33-11.125H12.65v-.021Z"/>
+  </g>
+</svg>
