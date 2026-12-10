@@ -10,9 +10,9 @@
 | :--- | :---: | :--- |
 | <a href="https://github.com/sqsssq/ZUFE-Thesis"><img src="./assets/logo-latex.svg" width="20" height="20" align="absmiddle" alt="LaTeX logo" /></a>&#8288;&nbsp;&#8288;**[LaTeX](https://github.com/sqsssq/ZUFE-Thesis)** | ✅&nbsp;维&#8288;护&#8288;中 | 上游开源的浙江财经大学 LaTeX 论文模板（非本组织开发，由原作者独立维护，作为本套件的排版基准）。 |
 | <a href="https://github.com/zufe-thesis-toolkit/ZUFE-Thesis-Quarto"><img src="./assets/logo-quarto.svg" width="20" height="20" align="absmiddle" alt="Quarto logo" /></a>&#8288;&nbsp;&#8288;**[Quarto](https://github.com/zufe-thesis-toolkit/ZUFE-Thesis-Quarto)** | ✅&nbsp;维&#8288;护&#8288;中 | 本组织开发的 Quarto 论文与实践报告扩展（[使用文档](https://quarto.glacia.fun)），支持以 Markdown 写作并一键渲染规范 PDF 与可编辑 Word。 |
-| <img src="./assets/logo-typst.svg" width="20" height="20" align="absmiddle" alt="Typst logo" />&#8288;&nbsp;&#8288;**Typst** | ❌&nbsp;已&#8288;取&#8288;消 | 原计划开发的原生 Typst 学位论文排版模板与迁移方案，现已取消。 |
-| <img src="./assets/logo-desktop.svg" width="20" height="20" align="absmiddle" alt="Desktop logo" />&#8288;&nbsp;&#8288;**Desktop** | ❌&nbsp;已&#8288;取&#8288;消 | 原计划提供项目创建、可视化编辑与一键导出的一站式桌面客户端，现已取消。 |
-| <img src="./assets/logo-proposal.svg" width="20" height="20" align="absmiddle" alt="Proposal logo" />&#8288;&nbsp;&#8288;**Proposal** | ❌&nbsp;已&#8288;取&#8288;消 | 原计划面向毕业论文开题报告与文献综述的配套排版模板，现已取消。 |
+| <img src="./assets/logo-typst.svg" width="20" height="20" align="absmiddle" alt="Typst logo" />&#8288;&nbsp;&#8288;**Typst** | 💭&nbsp;规&#8288;划&#8288;中 | 计划开发的原生 Typst 学位论文排版模板与迁移方案，现在规划阶段。 |
+| <img src="./assets/logo-desktop.svg" width="20" height="20" align="absmiddle" alt="Desktop logo" />&#8288;&nbsp;&#8288;**Desktop** | ❌&nbsp;已&#8288;取&#8288;消 | 原计划提供项目创建、可视化编辑与一键导出的一站式桌面客户端，现已取消（成本收益差距过大）。 |
+| <img src="./assets/logo-proposal.svg" width="20" height="20" align="absmiddle" alt="Proposal logo" />&#8288;&nbsp;&#8288;**Proposal** | ❌&nbsp;已&#8288;取&#8288;消 | 原计划面向毕业论文开题报告与文献综述的配套排版模板，现已取消（必要性过低）。 |
 
 <br />
 
